@@ -1,5 +1,7 @@
 # RAG Playbook
 
+**Project page:** [tools.glyphsmith.dev/rag-playbook](https://tools.glyphsmith.dev/rag-playbook), part of [Glyphsmith](https://glyphsmith.dev/), the research and engineering practice of Ann Naser Nabil.
+
 > A hands-on Retrieval-Augmented Generation portfolio: 34 project cards covering
 > Projects 01-36, 10 python-first concept tracks, runnable notebooks, reusable
 > pipeline components, benchmark datasets, and special-document experiments.
